@@ -28,13 +28,13 @@ const api=(p,o={})=>fetch('/api/'+p,{...o,headers:{authorization:'Bearer '+T,...
 const TABS={banner:'🎉 ব্যানার ও সেটিংস',products:'🛍 পণ্য',cats:'🗂 ক্যাটাগরি',coupons:'🏷 কুপন',zones:'🚚 ডেলিভারি',proofs:'📸 প্রমাণ',codes:'✅ ভেরিফাইড কোড',reviews:'⭐ রিভিউ'};
 const S={
  banner:[['on','ব্যানার চালু','check'],['text','ব্যানারের লেখা'],['secs','কত সেকেন্ড দেখাবে (০ = সবসময় থাকবে)','number'],['link','লিংক (ঐচ্ছিক)']],
- products:[['name','নাম'],['cat','ক্যাটাগরি','cat'],['price','মূল্য','number'],['old','আগের মূল্য (কাটা দাম)','number'],['img','ছবি','img'],['desc','বিবরণ','area'],['stock','স্টকে আছে','check']],
+ products:[['name','নাম'],['slug','লিংকের নাম (ইংরেজিতে, যেমন face-serum)। খালি রাখলে নামের ইংরেজি অংশ থেকে নিজে হবে'],['cat','ক্যাটাগরি','cat'],['price','মূল্য','number'],['old','আগের মূল্য (কাটা দাম)','number'],['img','ছবি','img'],['desc','বিবরণ','area'],['stock','স্টকে আছে','check']],
  cats:[['n','ক্যাটাগরির নাম']],
  coupons:[['code','কুপন কোড'],['type','ধরন','sel:pct|flat'],['val','পরিমাণ (% বা ৳)','number'],['min','ন্যূনতম অর্ডার','number'],['on','চালু','check']],
  zones:[['n','এলাকা'],['c','চার্জ','number']],
  proofs:[['img','স্ক্রিনশট','img'],['text','বিবরণ'],['link','ফেসবুক/মেসেঞ্জার লিংক']],
  reviews:[['name','নাম'],['rating','রেটিং (১-৫)','number'],['text','রিভিউ','area'],['verified','✔ যাচাইকৃত ক্রেতা ব্যাজ','check'],['ok','প্রকাশিত (অনুমোদন)','check']]};
-const NEW={cats:()=>({n:''}),products:()=>({id:'p'+Date.now(),name:'',cat:'',price:0,old:0,img:'',desc:'',stock:true}),coupons:()=>({code:'',type:'pct',val:10,min:0,on:true}),zones:()=>({n:'',c:0}),proofs:()=>({img:'',text:'',link:''}),reviews:()=>({name:'',rating:5,text:'',verified:false,ok:true})};
+const NEW={cats:()=>({n:''}),products:()=>({id:'p'+Date.now(),name:'',slug:'',cat:'',price:0,old:0,img:'',desc:'',stock:true}),coupons:()=>({code:'',type:'pct',val:10,min:0,on:true}),zones:()=>({n:'',c:0}),proofs:()=>({img:'',text:'',link:''}),reviews:()=>({name:'',rating:5,text:'',verified:false,ok:true})};
 const fld=(path,[k,l,t],v)=>{const p=path+'.'+k;
  if(t=='cat')return `<label>${l}<select data-p="${p}"><option value="">— নেই —</option>${(D.cats||[]).map(c=>`<option ${c.n==v?'selected':''}>${esc(c.n)}</option>`).join('')}</select></label>`;
  if(t=='check')return `<label class="c"><input type="checkbox" data-p="${p}" ${v?'checked':''}> ${l}</label>`;
