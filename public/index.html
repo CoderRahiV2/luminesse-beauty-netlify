@@ -1,20 +1,204 @@
 <!doctype html>
 <html lang="bn">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Luminesse Beauty | সাশ্রয়ী Cosmetics, Lipstick & Skincare</title>
-<meta name="description" content="Luminesse Beauty-তে সাশ্রয়ী lipstick, skincare ও everyday beauty essentials। আপনার সৌন্দর্য, আপনার স্টাইল—Making Beauty personal. Messenger-এ সহজে অর্ডার করুন।">
-<meta name="robots" content="index,follow,max-image-preview:large"><meta name="theme-color" content="#f7eeeb">
-<link rel="canonical" href="/">
-<meta property="og:type" content="website"><meta property="og:title" content="Luminesse Beauty | Making Beauty personal"><meta property="og:description" content="সাশ্রয়ী cosmetics, lipstick ও skincare—আপনার জন্য যত্ন করে বেছে নেওয়া।"><meta property="og:image" content="/assets/images/logo.png">
-<link rel="stylesheet" href="/assets/css/style.css"><script type="module" src="/assets/js/app.js" defer></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BeautyStore","name":"Luminesse Beauty","url":"/","image":"/assets/images/logo.png","description":"Affordable cosmetics, lipsticks, skincare and beauty essentials.","sameAs":["https://www.facebook.com/people/Luminesse-Beauty/61590839113495/"]}</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Luminesse Beauty – সেরা দামে বিউটি প্রোডাক্ট | সারাদেশে ক্যাশ অন ডেলিভারি</title>
+<meta name="description" content="Luminesse Beauty থেকে কিনুন স্কিনকেয়ার ও বিউটি প্রোডাক্ট সেরা দামে। সারাদেশে ক্যাশ অন ডেলিভারি, শুধু ডেলিভারি চার্জ অ্যাডভান্স। ৩-৫ দিনে হাতে।">
+<meta name="theme-color" content="#fffaf6" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#130e10" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" href="/icons/favicon-32.png"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Luminesse">
+<meta property="og:type" content="website"><meta property="og:title" content="Luminesse Beauty – সেরা দামে বিউটি প্রোডাক্ট"><meta property="og:description" content="সারাদেশে ক্যাশ অন ডেলিভারি, ৩-৫ দিনে হাতে।"><meta property="og:locale" content="bn_BD"><meta property="og:site_name" content="Luminesse Beauty"><meta property="og:image" content="/og.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="image" href="/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap">
+<style>
+:root{--bg:#fffaf6;--card:#fff;--tx:#2a1f22;--mu:#7a6a6e;--ac:#9d4a5b;--ac2:#c9788a;--on:#fff;--ok:#16a34a;--bd:#f0e4e0}
+@media(prefers-color-scheme:dark){:root{--bg:#130e10;--card:#1e1619;--tx:#f6ecee;--mu:#b0a0a4;--ac:#e8a0b0;--ac2:#f2c4cd;--on:#2a1019;--bd:#32262a}.lg img{filter:invert(1)}}
+*{box-sizing:border-box;margin:0}
+body{font:16px/1.6 "Hind Siliguri",system-ui,sans-serif;background:var(--bg);color:var(--tx);padding-top:env(safe-area-inset-top)}
+img{max-width:100%;display:block}a{color:var(--ac)}
+.w{max-width:1100px;margin:auto;padding:0 16px}
+#bn{background:linear-gradient(90deg,var(--ac),var(--ac2));color:var(--on);text-align:center;padding:10px 16px;font-weight:600;display:none;animation:d .5s}
+#bn a{color:var(--on)}
+@keyframes d{from{transform:translateY(-100%)}}
+header{display:flex;justify-content:space-between;align-items:center;padding:12px 0}
+.lg img{height:44px;width:auto}#ib{display:none}
+.hint{display:none;background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:10px 14px;margin-bottom:10px;font-size:14px}
+.b{display:inline-block;border:0;border-radius:999px;padding:10px 20px;font:600 15px inherit;font-family:inherit;cursor:pointer;text-decoration:none;color:var(--on);background:linear-gradient(90deg,var(--ac),var(--ac2));text-align:center}
+.b.o{background:none;color:var(--tx);border:1.5px solid var(--bd)}
+.b.g{background:#25d366;color:#fff}
+.b[disabled]{opacity:.5;cursor:not-allowed}
+.hero{text-align:center;padding:30px 0 18px}
+.hero h1{font-size:clamp(28px,6vw,46px);line-height:1.25}
+.hero p{color:var(--mu);margin:10px auto 16px;max-width:560px}
+h2{font-size:24px;margin:34px 0 12px}
+.ch{margin:22px 0 10px;font-size:19px;color:var(--ac)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 0 10px}
+.chip{border:1.5px solid var(--bd);background:var(--card);color:var(--tx);border-radius:999px;padding:6px 16px;font:inherit;cursor:pointer;white-space:nowrap}
+.chip.on{background:var(--ac);color:var(--on);border-color:var(--ac)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.card img{aspect-ratio:1;object-fit:cover;width:100%;background:var(--bd)}
+.cb{padding:14px;display:flex;flex-direction:column;gap:8px;flex:1}
+.pr{font-size:22px;font-weight:700;color:var(--ac)}.pr s{font-size:14px;color:var(--mu);font-weight:400}
+.tag{font-size:12px;background:var(--ok);color:#fff;border-radius:6px;padding:1px 7px;margin-left:6px}
+.cb p{color:var(--mu);font-size:14px;flex:1}.cb .b{width:100%}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:14px;overflow:hidden}
+td{padding:12px 16px;border-bottom:1px solid var(--bd)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.st,.rv{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px}
+.st b.n{display:block;color:var(--ac);font-size:22px}
+.pf img{aspect-ratio:3/4;object-fit:cover;border-radius:12px;width:100%}
+input,select,textarea{width:100%;padding:11px 12px;border:1.5px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx);font:inherit;margin:4px 0 8px}
+dialog{border:0;border-radius:20px;padding:18px;width:min(500px,94vw);background:var(--card);color:var(--tx);max-height:92vh}
+dialog::backdrop{background:#000a}
+.ci{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid var(--bd)}
+.qb{display:flex;align-items:center;gap:10px}.qb button{width:32px;height:32px;border-radius:50%;border:1.5px solid var(--bd);background:none;color:var(--tx);font-size:18px;cursor:pointer}
+.sum{background:var(--bg);border-radius:12px;padding:12px;font-size:15px}.sum div{display:flex;justify-content:space-between;gap:8px}
+.sum .t{font-weight:700;font-size:18px;border-top:1px dashed var(--bd);margin-top:6px;padding-top:6px}
+.fl{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:9;box-shadow:0 6px 20px #0004}
+#cartb{right:auto;left:16px}
+footer{text-align:center;color:var(--mu);padding:36px 0 90px;font-size:14px}
+footer .sc{display:flex;gap:16px;justify-content:center;margin-bottom:10px;font-size:16px}
+.msg{font-size:14px;margin:-4px 0 8px}
+</style>
 </head>
-<body><a class="skip-link" href="#main">মূল কনটেন্টে যান</a><div id="site-header"></div>
-<main id="main">
-<section class="hero"><div class="container hero-grid"><div><p class="eyebrow">BEAUTY • CARE • CONFIDENCE</p><h1>সৌন্দর্য, <em>আপনার মতো।</em></h1><p class="hero-text">প্রতিদিনের সাজ ও skincare-এর জন্য বেছে নিন Luminesse Beauty-এর সাশ্রয়ী ও স্টাইলিশ পণ্য। <strong>আপনার সৌন্দর্য—আপনার নিজের গল্প।</strong></p><div class="hero-actions"><a class="btn btn-dark" href="/shop.html">শপিং শুরু করুন</a><a class="btn btn-light" href="https://m.me/61590839113495" target="_blank" rel="noopener">Messenger-এ কথা বলুন</a></div><div class="trust-row"><span>✓ সাশ্রয়ী দাম</span><span>✓ নির্বাচিত beauty essentials</span><span>✓ সহজ Messenger অর্ডার</span></div></div><div class="hero-art"><div class="glow"></div><img src="/assets/images/logo.png" alt="Luminesse Beauty logo" width="480" height="480" fetchpriority="high"><div class="hero-badge">Making<br><b>Beauty</b><br>personal</div></div></div></section>
-<section class="section"><div class="container"><div class="section-head"><div><p class="eyebrow">আপনার জন্য বেছে নেওয়া</p><h2>Beauty, <em>your way.</em></h2></div><a class="text-link" href="/shop.html">সব পণ্য দেখুন →</a></div><div class="category-grid"><a class="category-card category-lip" href="/shop.html?category=lipsticks"><span>Lipsticks</span><small>আপনার confidence-এ যোগ হোক রঙ</small></a><a class="category-card category-skin" href="/shop.html?category=skincare"><span>Skincare</span><small>আপনার glow-এর যত্ন নিন</small></a><a class="category-card category-other" href="/shop.html?category=beauty"><span>Beauty Essentials</span><small>প্রতিদিনের সাজের প্রিয় সঙ্গী</small></a></div></div></section>
-<section class="section soft"><div class="container"><div class="section-head"><div><p class="eyebrow">আজকের পছন্দ</p><h2>Featured products</h2></div><a class="text-link" href="/shop.html">Collection দেখুন →</a></div><div id="featured-products" class="product-grid"><div class="loading">পণ্য লোড হচ্ছে…</div></div></div></section>
-<section class="story"><div class="container story-inner"><div><p class="eyebrow">আমাদের ভাবনা</p><h2>Simple beauty.<br><em>Made personal.</em></h2></div><p>সৌন্দর্য মানে শুধু trend অনুসরণ করা নয়। নিজের পছন্দ, নিজের confidence আর নিজের যত্নকে উদযাপন করাই Luminesse Beauty-এর লক্ষ্য। তাই আমরা cosmetics ও skincare-এর এমন পণ্য বেছে নিই যা সুন্দর, ব্যবহারযোগ্য এবং সাধ্যের মধ্যে থাকে।</p></div></section>
-<section class="cta"><div class="container cta-inner"><div><p class="eyebrow">আপনার পছন্দের পণ্য খুঁজে পেয়েছেন?</p><h2>একটি মেসেজেই অর্ডার করুন।</h2><p>পণ্যের availability, দাম ও delivery সম্পর্কে জানতে আমাদের Messenger-এ লিখুন।</p></div><a class="btn btn-dark" href="https://m.me/61590839113495" target="_blank" rel="noopener">Messenger-এ অর্ডার করুন →</a></div></section>
-</main><div id="site-footer"></div></body></html>
+<body>
+<div id="bn" role="status"></div>
+<div class="w">
+<header><a class="lg" href="/" aria-label="Luminesse Beauty"><img src="/logo.webp" alt="Luminesse Beauty লোগো" width="73" height="44"></a><span style="display:flex;gap:8px"><button class="b o" id="ib">📲 অ্যাপ</button><a class="b g" id="hw" href="#" rel="noopener">WhatsApp</a></span></header>
+<div class="hint" id="ih">📲 অ্যাপ হিসেবে রাখতে Safari-তে <b>Share</b> চেপে <b>Add to Home Screen</b> দিন।</div>
+<section class="hero"><h1>Luminesse Beauty<br>আপনার সৌন্দর্যের যত্নে</h1><p>সারাদেশে ক্যাশ অন ডেলিভারি। হোয়াটসঅ্যাপে সরাসরি কথা বলুন আর বিশেষ ছাড় পান।</p><a class="b" href="#products">পণ্য দেখুন</a></section>
+
+<h2 id="products">আমাদের পণ্য</h2>
+<input id="q" type="search" placeholder="🔍 পণ্য খুঁজুন…" aria-label="পণ্য খুঁজুন">
+<div class="chips" id="cats"></div>
+<div id="pg"><p class="rv">লোড হচ্ছে…</p></div>
+
+<h2>ডেলিভারি চার্জ</h2>
+<table><tbody id="zt"></tbody></table>
+<p style="color:var(--mu);margin-top:8px">ডেলিভারি সময়: সর্বোচ্চ ৩ থেকে ৫ দিন। সারাদেশে ক্যাশ অন ডেলিভারি।</p>
+
+<h2>কীভাবে অর্ডার করবেন?</h2>
+<div class="steps">
+<div class="st"><b class="n">১</b>পণ্য কার্টে যোগ করে নাম, ফোন ও ঠিকানা/লোকেশন দিন।</div>
+<div class="st"><b class="n">২</b>হোয়াটসঅ্যাপে অর্ডার মেসেজ পাঠান।</div>
+<div class="st"><b class="n">৩</b>বিকাশ <b id="bk"></b> নাম্বারে Send Money করে ট্রানজেকশন নাম্বার দিন। কনফার্ম হলে অর্ডার প্রসেস শুরু।</div>
+<div class="st"><b class="n">৪</b><span id="s4"></span></div>
+</div>
+
+<div id="pfs" hidden><h2>আগের ক্রেতাদের প্রমাণ</h2><div class="grid pf" id="pf"></div></div>
+<h2>ক্রেতাদের রিভিউ</h2><div class="grid" id="rg"></div>
+<h2 id="review">আপনার রিভিউ দিন</h2>
+<p style="color:var(--mu);margin-bottom:8px;max-width:520px">শুধু যাচাইকৃত ক্রেতারা রিভিউ দিতে পারেন। পণ্য হাতে পাওয়ার পর হোয়াটসঅ্যাপে একটি ভেরিফিকেশন কোড পাঠানো হবে। কোড না পেলে <a id="rw" href="#" rel="noopener">হোয়াটসঅ্যাপে জানান</a>।</p>
+<form id="rf" class="rv" style="max-width:520px">
+<input name="name" placeholder="আপনার নাম" required maxlength="40">
+<input name="code" placeholder="ভেরিফিকেশন কোড (যেমন LB-AB12C)" required maxlength="20" autocapitalize="characters" style="text-transform:uppercase">
+<select name="rating" aria-label="রেটিং"><option value="5">★★★★★</option><option value="4">★★★★☆</option><option value="3">★★★☆☆</option><option value="2">★★☆☆☆</option><option value="1">★☆☆☆☆</option></select>
+<textarea name="text" rows="3" placeholder="পণ্য কেমন লেগেছে?" required maxlength="500"></textarea>
+<button class="b">রিভিউ পাঠান</button><p class="msg" id="rm"></p>
+</form>
+<footer><div class="sc" id="sc"></div>© Luminesse Beauty · সব অধিকার সংরক্ষিত</footer>
+</div>
+<button class="b fl" id="cartb" aria-label="কার্ট">🛒 কার্ট (<span id="cc">০</span>)</button>
+<a class="b g fl" id="fw" href="#" rel="noopener">💬 চ্যাট</a>
+
+<dialog id="dg">
+<div id="cv">
+<div style="display:flex;justify-content:space-between;align-items:center"><h3>🛒 আপনার কার্ট</h3><button class="b o" id="x1" style="padding:6px 14px">✕</button></div>
+<div id="ci"></div>
+<form id="of" method="dialog" style="margin-top:10px">
+<input id="nm" placeholder="আপনার নাম" required autocomplete="name">
+<input id="ph" type="tel" placeholder="মোবাইল নাম্বার" required autocomplete="tel" pattern="[0-9+]{10,14}">
+<select id="zs" aria-label="এলাকা"></select>
+<textarea id="ad" rows="2" placeholder="সম্পূর্ণ ঠিকানা (গ্রাম/এলাকা, থানা, জেলা)" required></textarea>
+<button type="button" class="b o" id="lb" style="width:100%;margin-bottom:8px">📍 আমার লোকেশন শেয়ার করুন</button>
+<div style="display:flex;gap:8px"><input id="cp" placeholder="কুপন কোড" style="margin:0"><button type="button" class="b o" id="ca">প্রয়োগ</button></div>
+<p class="msg" id="cm"></p>
+<div class="sum" id="sm"></div>
+<button class="b" style="width:100%;margin-top:12px">অর্ডার নিশ্চিত করুন</button>
+</form></div>
+<div id="done" hidden>
+<h3>✅ প্রায় শেষ!</h3>
+<p>হোয়াটসঅ্যাপ খুলে মেসেজটি পাঠান (না খুললে নিচের বোতাম চাপুন)। এরপর:</p>
+<ol style="margin:10px 0 10px 20px"><li>বিকাশ <b id="b2"></b> নাম্বারে <b id="ap"></b> (<span id="at"></span>) Send Money করুন।</li><li>ট্রানজেকশন নাম্বারটি হোয়াটসঅ্যাপে পাঠান।</li><li>কনফার্ম হলে ৩-৫ দিনে পণ্য পৌঁছাবে। বাকি <b id="cd"></b> হাতে পেয়ে ক্যাশ অন ডেলিভারিতে দিন।</li></ol>
+<div style="display:flex;gap:8px"><a class="b g" id="wl" target="_blank" rel="noopener" style="flex:1">হোয়াটসঅ্যাপে পাঠান</a><button class="b o" id="cb">কপি নাম্বার</button></div>
+<button class="b o" id="cl" style="width:100%;margin-top:8px">বন্ধ করুন</button>
+</div></dialog>
+
+<script>
+const $=s=>document.querySelector(s),bn=n=>(+n).toLocaleString('bn-BD'),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+let D,disc=0,loc='',bd=0,cat='',qs='',C={};
+try{C=JSON.parse(localStorage.lc||'{}')}catch{}
+const wa=m=>`https://wa.me/${D.wa}?text=${encodeURIComponent(m)}`;
+const sv=()=>{try{localStorage.lc=JSON.stringify(C)}catch{}$('#cc').textContent=bn(Object.values(C).reduce((a,b)=>a+b,0))};
+const items=()=>D.products.filter(p=>C[p.id]&&p.stock).map(p=>({p,q:C[p.id]}));
+const advT=()=>D.advMode=='percent'?`মোট বিলের ${bn(D.advPct||50)}% অ্যাডভান্স বিকাশে দিন, বাকিটা পণ্য হাতে পেয়ে ক্যাশ অন ডেলিভারিতে দিন।`:'শুধু ডেলিভারি চার্জ বিকাশে অ্যাডভান্স দিন। পণ্যের মূল্য হাতে পেয়ে ক্যাশ অন ডেলিভারিতে দিন।';
+const ask=p=>`আসসালামু আলাইকুম।\n\nআমি Luminesse Beauty থেকে এই পণ্যটি কিনতে আগ্রহী।\n\nপণ্যের নাম: ${p.name}\nবর্তমান মূল্য: ৳${bn(p.price)}\n\nপণ্যটি কি আরও কিছুটা কম দামে পাওয়া সম্ভব? আমার জন্য কি কোনো বিশেষ ছাড়ের ব্যবস্থা করা যাবে?\n\nধন্যবাদ।`;
+const card=(p,i)=>{const dp=p.old>p.price?Math.round((1-p.price/p.old)*100):0;
+ return `<article class="card">${p.img?`<img src="${esc(p.img)}" alt="${esc(p.name)}" width="400" height="400" ${i?'loading="lazy"':'fetchpriority="high"'}>`:'<div style="aspect-ratio:1;background:var(--bd)"></div>'}<div class="cb"><h3>${esc(p.name)}</h3><div class="pr">৳${bn(p.price)} ${dp?`<s>৳${bn(p.old)}</s><span class="tag">-${bn(dp)}%</span>`:''}</div><p>${esc(p.desc)}</p>${p.stock?`<button class="b" data-add="${esc(p.id)}">🛒 কার্টে যোগ করুন</button><button class="b o" data-buy="${esc(p.id)}">এখনই কিনুন</button>`:'<button class="b" disabled>স্টক শেষ</button>'}<a class="b o" target="_blank" rel="noopener" href="${wa(ask(p))}">আপনি কি আরো কমে চান?</a></div></article>`};
+function list(){
+ const cs=D.cats||[],f=D.products.filter(p=>(!cat||p.cat===cat)&&(!qs||(p.name+' '+p.desc+' '+(p.cat||'')).toLowerCase().includes(qs))),grp=!cat&&!qs&&cs.length;
+ const g=grp?[...cs.map(c=>[c.n,f.filter(p=>p.cat===c.n)]),['অন্যান্য',f.filter(p=>!cs.some(c=>c.n===p.cat))]]:[['',f]];let i=0;
+ $('#pg').innerHTML=f.length?g.filter(x=>x[1].length).map(([n,a])=>(grp?`<h3 class="ch">${esc(n)}</h3>`:'')+`<div class="grid">${a.map(p=>card(p,i++)).join('')}</div>`).join(''):'<p class="rv">কোনো পণ্য পাওয়া যায়নি।</p>'}
+function draw(){
+ const b=D.banner;
+ if(b&&b.on&&b.text&&!bd){bd=1;const e=$('#bn');e.innerHTML=b.link?`<a href="${esc(b.link)}">${esc(b.text)}</a>`:esc(b.text);e.style.display='block';if(+b.secs>0)setTimeout(()=>e.style.display='none',b.secs*1000)}
+ $('#hw').href=$('#fw').href=wa('আসসালামু আলাইকুম, Luminesse Beauty সম্পর্কে জানতে চাই।');
+ $('#rw').href=wa('আসসালামু আলাইকুম, আমি Luminesse Beauty থেকে পণ্য পেয়েছি। রিভিউ দেওয়ার জন্য ভেরিফিকেশন কোড চাই। অর্ডারের নাম ও ফোন: ');
+ $('#bk').textContent=D.bkash;$('#s4').textContent=advT();
+ D.cats=D.cats||[];
+ $('#cats').innerHTML=D.cats.length?['',...D.cats.map(c=>c.n)].map(n=>`<button class="chip${n==cat?' on':''}" data-c="${esc(n)}">${n?esc(n):'সব'}</button>`).join(''):'';
+ list();
+ $('#zt').innerHTML=D.zones.map(z=>`<tr><td>${esc(z.n)}</td><td><b>৳${bn(z.c)}</b></td></tr>`).join('');
+ const zv=$('#zs').value;$('#zs').innerHTML=D.zones.map((z,i)=>`<option value="${i}">${esc(z.n)} – ডেলিভারি ৳${bn(z.c)}</option>`).join('');if(zv)$('#zs').value=zv;
+ $('#pfs').hidden=!D.proofs.length;
+ $('#pf').innerHTML=D.proofs.map(x=>`<figure>${x.img?`<img src="${esc(x.img)}" alt="${esc(x.text)}" loading="lazy" width="300" height="400">`:''}<figcaption style="font-size:14px">${esc(x.text)} ${x.link?`<a href="${esc(x.link)}" target="_blank" rel="noopener nofollow">ফেসবুকে দেখুন</a>`:''}</figcaption></figure>`).join('');
+ $('#rg').innerHTML=D.reviews.length?D.reviews.map(r=>`<div class="rv"><b>${esc(r.name)}</b> <span style="color:#f59e0b">${'★'.repeat(r.rating)}</span>${r.verified?'<span class="tag">✔ যাচাইকৃত ক্রেতা</span>':''}<p>${esc(r.text)}</p></div>`).join(''):'<p style="color:var(--mu)">এখনো কোনো রিভিউ নেই। প্রথম রিভিউ আপনার হোক!</p>';
+ const u=(v,h)=>v?(/^https?:/i.test(v)?v:h+v.replace(/^@/,'')):'',fb=u(D.fb,'https://facebook.com/'),ig=u(D.ig,'https://instagram.com/');
+ $('#sc').innerHTML=(fb?`<a href="${esc(fb)}" target="_blank" rel="noopener nofollow me">ফেসবুক</a>`:'')+(ig?`<a href="${esc(ig)}" target="_blank" rel="noopener nofollow me">ইনস্টাগ্রাম</a>`:'');
+ const j={"@context":"https://schema.org","@graph":[{"@type":"Store","name":"Luminesse Beauty","logo":location.origin+"/icons/icon-512.png","image":location.origin+"/og.png","url":location.origin,"telephone":"+"+D.wa,"areaServed":"BD","sameAs":[fb,ig].filter(Boolean)},...D.products.map(p=>({"@type":"Product","name":p.name,"description":p.desc,"category":p.cat||undefined,"image":p.img?new URL(p.img,location.origin).href:undefined,"offers":{"@type":"Offer","priceCurrency":"BDT","price":p.price,"availability":"https://schema.org/"+(p.stock?"InStock":"OutOfStock")}}))]};
+ let s=$('#ld');if(!s){s=document.createElement('script');s.id='ld';s.type='application/ld+json';document.head.append(s)}s.textContent=JSON.stringify(j);
+ sv();if($('#dg').open)cart();
+}
+async function load(){try{D=JSON.parse(localStorage.lum);draw()}catch{}
+ try{D=await(await fetch('/api/data')).json();try{localStorage.lum=JSON.stringify(D)}catch{}draw()}catch{}}
+load();
+{const l=document.createElement('link');l.rel='canonical';l.href=location.origin+'/';document.head.append(l)}
+if('serviceWorker'in navigator)addEventListener('load',()=>navigator.serviceWorker.register('/sw.js'));
+let ip;addEventListener('beforeinstallprompt',e=>{e.preventDefault();ip=e;$('#ib').style.display='inline-block'});
+$('#ib').onclick=async()=>{ip.prompt();await ip.userChoice;ip=null;$('#ib').style.display='none'};
+addEventListener('appinstalled',()=>$('#ib').style.display='none');
+if(/iphone|ipad|ipod/i.test(navigator.userAgent)&&!navigator.standalone)$('#ih').style.display='block';
+
+function calc(){const it=items(),sub=it.reduce((a,x)=>a+x.p.price*x.q,0),z=D.zones[+$('#zs').value||0]||{n:'',c:0},dl=it.length?+z.c:0,tot=Math.max(0,sub-disc)+dl,adv=D.advMode=='percent'?Math.ceil(tot*(D.advPct||50)/100):dl;
+ $('#sm').innerHTML=`<div><span>পণ্য</span><span>৳${bn(sub)}</span></div><div><span>ছাড়</span><span>-৳${bn(disc)}</span></div><div><span>ডেলিভারি (${esc(z.n)})</span><span>৳${bn(dl)}</span></div><div class="t"><span>মোট</span><span>৳${bn(tot)}</span></div><div><span>অ্যাডভান্স (বিকাশে)</span><b>৳${bn(adv)}</b></div><div><span>ডেলিভারিতে ক্যাশ</span><span>৳${bn(tot-adv)}</span></div>`;return{it,sub,z,dl,tot,adv}}
+function cart(){const it=items();
+ $('#ci').innerHTML=it.length?it.map(({p,q})=>`<div class="ci"><div><b>${esc(p.name)}</b><br><small>৳${bn(p.price)} × ${bn(q)} = ৳${bn(p.price*q)}</small></div><div class="qb"><button type="button" data-q="${esc(p.id)}|-1" aria-label="কমান">−</button><b>${bn(q)}</b><button type="button" data-q="${esc(p.id)}|1" aria-label="বাড়ান">+</button></div></div>`).join(''):'<p style="color:var(--mu);padding:12px 0">কার্ট খালি। পণ্য যোগ করুন।</p>';
+ $('#of').hidden=!it.length;calc()}
+function openCart(){$('#cv').hidden=false;$('#done').hidden=true;cart();if(!$('#dg').open)$('#dg').showModal()}
+document.addEventListener('click',e=>{const t=e.target.closest('[data-add],[data-buy],[data-q],[data-c],#cartb,#x1,#cl');if(!t)return;const d=t.dataset;
+ if(d.c!==undefined){cat=d.c;document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x.dataset.c==cat));list();return}
+ if(d.add||d.buy){const k=d.add||d.buy;C[k]=(C[k]||0)+1;disc=0;sv();if(d.buy)openCart();else{t.textContent='✓ যোগ হয়েছে';setTimeout(()=>t.textContent='🛒 কার্টে যোগ করুন',900)}return}
+ if(d.q){const[k,n]=d.q.split('|');C[k]=Math.max(0,(C[k]||0)+ +n);if(!C[k])delete C[k];disc=0;$('#cm').textContent='';sv();cart();return}
+ if(t.id=='cartb')openCart();else $('#dg').close()});
+$('#q').oninput=e=>{qs=e.target.value.trim().toLowerCase();list()};
+$('#zs').oninput=()=>{disc=0;$('#cm').textContent='';calc()};
+$('#ca').onclick=async()=>{const c=$('#cp').value.trim();if(!c)return;
+ try{const r=await(await fetch(`/api/coupon?code=${encodeURIComponent(c)}&sub=${calc().sub}`)).json();disc=r.ok?r.off:0;$('#cm').textContent=r.msg;$('#cm').style.color=r.ok?'var(--ok)':'#dc2626';calc()}catch{$('#cm').textContent='নেটওয়ার্ক সমস্যা'}};
+$('#lb').onclick=()=>navigator.geolocation?navigator.geolocation.getCurrentPosition(p=>{loc=`https://maps.google.com/?q=${p.coords.latitude},${p.coords.longitude}`;$('#lb').textContent='✅ লোকেশন যুক্ত হয়েছে'},()=>alert('লোকেশন পাওয়া যায়নি, ঠিকানা ভালোভাবে লিখুন।')):0;
+$('#of').onsubmit=e=>{e.preventDefault();const c=calc();if(!c.it.length)return;const code=disc?$('#cp').value.trim():'';
+ const m=`আসসালামু আলাইকুম।\nআমি Luminesse Beauty থেকে অর্ডার করতে চাই।\n\n${c.it.map((x,i)=>`${i+1}) ${x.p.name} × ${x.q} = ৳${x.p.price*x.q}`).join('\n')}\n\nপণ্যের মূল্য: ৳${c.sub}\n${code?`কুপন: ${code} (-৳${disc})\n`:''}ডেলিভারি (${c.z.n}): ৳${c.dl}\nমোট বিল: ৳${c.tot}\nঅ্যাডভান্স (বিকাশ): ৳${c.adv}\nডেলিভারিতে ক্যাশ: ৳${c.tot-c.adv}\n\nনাম: ${$('#nm').value}\nমোবাইল: ${$('#ph').value}\nঠিকানা: ${$('#ad').value}${loc?`\nলোকেশন: ${loc}`:''}`;
+ $('#cv').hidden=true;$('#done').hidden=false;$('#b2').textContent=D.bkash;$('#ap').textContent='৳'+bn(c.adv);$('#cd').textContent='৳'+bn(c.tot-c.adv);$('#at').textContent=D.advMode=='percent'?bn(D.advPct||50)+'% অ্যাডভান্স':'ডেলিভারি চার্জ';
+ $('#wl').href=wa(m);window.open(wa(m),'_blank');C={};disc=0;sv()};
+$('#cb').onclick=()=>navigator.clipboard?.writeText(D.bkash).then(()=>$('#cb').textContent='কপি হয়েছে ✓');
+$('#rf').onsubmit=async e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target)),m=$('#rm'),b=e.target.querySelector('button');b.disabled=true;
+ try{const r=await fetch('/api/review',{method:'POST',body:JSON.stringify(f)}),j=await r.json();
+  if(r.ok){e.target.reset();m.style.color='var(--ok)';m.textContent=j.published?'ধন্যবাদ! আপনার রিভিউ প্রকাশিত হয়েছে।':'ধন্যবাদ! যাচাইয়ের পর রিভিউটি দেখা যাবে।'}
+  else{m.style.color='#dc2626';m.textContent=j.error||'ত্রুটি হয়েছে'}}catch{m.style.color='#dc2626';m.textContent='নেটওয়ার্ক সমস্যা, আবার চেষ্টা করুন'}
+ b.disabled=false};
+</script>
+</body>
+</html>

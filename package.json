@@ -1,8 +1,1 @@
-{
-  "name": "luminesse-beauty-netlify",
-  "private": true,
-  "type": "module",
-  "dependencies": {
-    "@netlify/blobs": "latest"
-  }
-}
+{"name":"luminesse-store","private":true,"type":"module","dependencies":{"@netlify/blobs":"^8.1.0","@netlify/functions":"^3.0.0"}}

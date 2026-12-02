@@ -1,69 +1,75 @@
-# Luminesse Beauty — 100% Netlify Edition
+# Luminesse Beauty – Netlify ওয়েবসাইট (README)
 
-This package is designed for **Netlify + Netlify Functions + Netlify Blobs only**. It does not use PHP, MySQL or Supabase.
+সাইট + অ্যাডমিন প্যানেল + ব্যাকএন্ড (Netlify Functions ও Blobs) সব একসাথে। আলাদা কোনো ডাটাবেস বা সার্ভার লাগে না।
 
-## Fixed in this edition
-- Correct Netlify Functions directory configuration (`netlify/functions`)
-- Functions are outside the published `public` folder
-- Admin session reads use strong consistency so login/logout changes are immediately visible
-- `/api/auth`, `/api/logout`, `/api/products`, `/api/health` routes are available
-- Admin login has clear backend errors instead of silently returning to login
-- Product image upload uses Netlify Blobs
-- Product records use Netlify Blobs
-- 4MB image limit to stay safely below Netlify buffered function request limits
-- Responsive storefront
-- Bengali + English modern marketing copy
-- SEO title, description, robots and structured data
-- Lazy-loaded product images and dimensions to reduce layout shift
-- No external Google Font request, reducing render-blocking/network work
-- Messenger ordering
+## ফোল্ডার কাঠামো
+```
+netlify.toml              ← Netlify সেটিংস (পাবলিশ ফোল্ডার, হেডার, ক্যাশ)
+package.json              ← ফাংশনের প্যাকেজ (নিজে ইনস্টল হয়)
+public/
+  index.html              ← কাস্টমার সাইট
+  admin/index.html        ← অ্যাডমিন প্যানেল (/admin)
+  sw.js, manifest.webmanifest, logo.webp, og.png, favicon.ico, icons/
+netlify/functions/api.mjs ← ব্যাকএন্ড (/api/*, /robots.txt, /sitemap.xml)
+```
+**গুরুত্বপূর্ণ:** `netlify.toml` অবশ্যই রিপোর একদম ওপরে (রুটে) থাকবে। zip খুলে `lum` ফোল্ডারটি নয়, তার **ভেতরের** সবকিছু আপলোড করুন।
 
-## Required Netlify variable
-Add one environment variable:
+## ডিপ্লয় (প্রথমবার) – GitHub দিয়ে (সবচেয়ে সহজ ও নিরাপদ)
+1. GitHub-এ নতুন একটি রিপো বানান (Private রাখতে পারেন)।
+2. zip-এর ভেতরের সব ফাইল ও ফোল্ডার ওই রিপোতে আপলোড করুন।
+3. Netlify → **Add new site → Import an existing project → GitHub** → রিপো বেছে নিন।
+4. Build settings:
+   - Build command: **খালি** (বা `echo "no build"`)
+   - Publish directory: **public**
+   - Functions directory: `netlify/functions`
+   (এগুলো `netlify.toml` থেকেও পড়া হয়)
+5. **Site configuration → Environment variables → Add variable**
+   - Key: `ADMIN_PASSWORD`  Value: আপনার গোপন পাসওয়ার্ড (১২+ অক্ষর)
+6. **Deploys → Trigger deploy → Deploy site**।
+7. সাইট: `আপনার-সাইট.netlify.app`  ·  অ্যাডমিন: `আপনার-সাইট.netlify.app/admin`
 
-`ADMIN_PASSWORD` = your private admin password
+বিকল্প (Netlify CLI): `npm i -g netlify-cli` → `netlify login` → `netlify link` → `netlify deploy --prod`
 
-Do not put the password in HTML or JavaScript.
+> drag-and-drop দিয়ে আপলোডে ফাংশনের প্যাকেজ ঠিকমতো না-ও আসতে পারে, তাই GitHub বা CLI ব্যবহার করুন।
 
-## Deploy
-Use a GitHub-connected Netlify site.
+## প্রথমবার অ্যাডমিনে যা ঠিক করবেন
+1. `/admin` এ ঢুকে পাসওয়ার্ড দিন।
+2. **ব্যানার ও সেটিংস** ট্যাবে:
+   - হোয়াটসঅ্যাপ নাম্বার: `8801516535646` (৮৮০ সহ, + ছাড়া)
+   - বিকাশ নাম্বার: `01603145729`
+   - অ্যাডভান্সের ধরন: `delivery` = শুধু ডেলিভারি চার্জ অ্যাডভান্স, বাকি ক্যাশ অন ডেলিভারি। `percent` = মোট বিলের % (পাশের ঘরে শতাংশ)
+   - ফেসবুক পেজ ও ইনস্টাগ্রাম লিংক (খালি রাখলে ফুটারে দেখাবে না)
+   - ব্যানার: লেখা, কত সেকেন্ড (৩/৫; `০` = সব সময় থাকবে)
+3. **🗂 ক্যাটাগরি** ট্যাবে ক্যাটাগরির নাম যোগ করুন।
+4. **🛍 পণ্য** ট্যাবে পণ্য যোগ করুন (ছবি আপলোড করলে নিজে ছোট হয়ে যায়)। প্রতিটি পণ্যে ক্যাটাগরি বেছে নিন।
+5. **🚚 ডেলিভারি** ট্যাবে এলাকাভিত্তিক চার্জ (ফেনী ৬০, ঢাকা ১১০, অন্যান্য ১২০)।
+6. পরিবর্তনের পর নিচের **💾 সেভ করুন** চাপুন। সাইটে সাথে সাথে লাইভ হয়।
 
-Repository root should contain:
+## অন্যান্য ফিচার
+- **🏷 কুপন:** কোড, % বা ফ্ল্যাট টাকা, ন্যূনতম অর্ডার, চালু/বন্ধ। কোড সার্ভারে যাচাই হয়, ভিজিটর তালিকা দেখতে পারে না।
+- **📸 প্রমাণ:** ফেসবুক/মেসেঞ্জারের স্ক্রিনশট ও লিংক।
+- **✅ ভেরিফাইড কোড (রিভিউয়ের জন্য):** ক্রেতা পণ্য পেলে নাম-ফোন দিয়ে কোড তৈরি করুন → "হোয়াটসঅ্যাপে পাঠান" চাপুন। ক্রেতা কোড দিয়ে একবারই রিভিউ দিতে পারবে।
+- **⭐ রিভিউ:** "প্রকাশিত" টিক দিলে সাইটে দেখায়। সেটিংসে "নিজে থেকে প্রকাশ" চালু করলে যাচাইকৃত রিভিউ সাথে সাথে প্রকাশ হয়।
+- **অর্ডার:** কার্টে একাধিক পণ্য → ঠিকানা/লোকেশন → হোয়াটসঅ্যাপে অর্ডার মেসেজ। অর্ডার সাইটে জমা থাকে না (হোয়াটসঅ্যাপ চ্যাটেই থাকে)।
+- **অ্যাপ ইনস্টল:** কাস্টমার সাইট ও `/admin` দুটোই ফোনে ইনস্টল করা যায়।
 
-- `public/`
-- `netlify/functions/`
-- `netlify.toml`
-- `package.json`
+## ডোমেইন ও SEO
+- Netlify → **Domain management → Add a domain**। HTTPS নিজে চালু হয়।
+- Google Search Console-এ `আপনার-ডোমেইন/sitemap.xml` জমা দিন।
 
-Netlify build settings should use the committed `netlify.toml`:
+## কম ক্রেডিট খরচের নিয়ম
+- পণ্য, দাম, কুপন, ব্যানার বদলাতে **অ্যাডমিন ব্যবহার করুন**, এতে ডিপ্লয় লাগে না।
+- কোড বদলালে তবেই ডিপ্লয় করুন (প্রতি প্রোডাকশন ডিপ্লয়ে ক্রেডিট খরচ হয়)।
+- ছবি অ্যাডমিন থেকে আপলোড করুন (নিজে ৯০০px WebP হয়)। বড় ছবি সরাসরি লিংক দেবেন না।
+- মাঝে মাঝে Netlify Usage পেজ দেখুন।
 
-- Publish directory: `public`
-- Functions directory: `netlify/functions`
-
-After adding `ADMIN_PASSWORD`, trigger a fresh production deploy.
-
-## Test backend before login
-Open:
-
-`https://YOUR-SITE.netlify.app/api/health`
-
-Expected response:
-
-`{"ok":true,"service":"Luminesse Beauty Netlify backend"}`
-
-If this endpoint is 404, the GitHub repository is not being deployed with the Functions directory/configuration.
-
-## Admin
-Open `/admin/` and use the value of `ADMIN_PASSWORD`.
-
-## Product upload
-Admin → Add product → name/category/price/stock/description → choose image → Upload product.
-
-Product data is stored in the site-wide `luminesse-products` Netlify Blobs store and images in `luminesse-images`.
-
-## Messenger
-Orders open:
-https://m.me/61590839113495
-
-## SEO
-Before launch, replace the relative canonical URLs with your final custom domain if you add one. Product detail pages generate their title and description from product data after loading.
+## সমস্যা হলে
+| সমস্যা | সমাধান |
+|---|---|
+| অ্যাডমিনে লগইন হয় না | `ADMIN_PASSWORD` ঠিক নামে দেওয়া আছে কিনা দেখুন, তারপর আবার ডিপ্লয় করুন |
+| `/api/data` এ 404 | `netlify.toml` রুটে আছে কিনা এবং Functions ডিরেক্টরি `netlify/functions` কিনা দেখুন |
+| সাইটে "লোড হচ্ছে…" থেকেই যায় | Netlify → Logs → Functions এ ত্রুটি দেখুন; ডিপ্লয় লগে `@netlify/blobs` ইনস্টল হয়েছে কিনা দেখুন |
+| সেভ করেও সাইটে বদলায় না | ব্রাউজার রিফ্রেশ করুন; ১-২ মিনিট অপেক্ষা করুন |
+| ছবি আপলোড হয় না | ছবি ৯০০KB-র কম হতে হবে; পরিষ্কার ব্রাউজারে আবার চেষ্টা করুন |
+| হোয়াটসঅ্যাপ লিংক কাজ করে না | নাম্বার `8801XXXXXXXXX` ফরম্যাটে (+ বা 0 দিয়ে শুরু নয়) |
+| পুরনো পেজ দেখায় | একবার রিফ্রেশ করুন (সার্ভিস ওয়ার্কার নতুন হয়ে যাবে) |
